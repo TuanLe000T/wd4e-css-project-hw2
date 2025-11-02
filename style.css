@@ -1,0 +1,116 @@
+/* style.css */
+/* Nguoi viet: [Ten cua ban] */
+/* Muc dich: Lien ket cho ca 3 trang HTML cua du an WD4E CSS */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+}
+
+/* Phan dau trang */
+header {
+  background-color: #2c3e50; /* xanh dam */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Thanh dieu huong */
+nav {
+  display: inline-block;
+  width: 80%;
+}
+
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* nav li {
+  display: inline-block;
+  width: 120px;
+} */
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+nav img {
+  width: 10%;
+}
+
+
+/* Noi dung chinh */
+main {
+  background-color: #ffffff;
+  font-size: 18px;
+  padding: 20px;
+  line-height: 1.6;
+  min-height: 400px;
+}
+
+/* Tieu de lon */
+h1 {
+  text-align: center;
+  font-family: 'Trebuchet MS', Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+/* Doan van */
+p {
+  line-height: 1.8;
+}
+
+/* Chan trang */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* Them mot chut khoang cach cho de nhin */
+section {
+  margin-bottom: 20px;
+}
+.skip {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background-color: #000;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip:focus {
+  top: 0;
+}
+
+/* Lưới hai cột hiển thị hình ảnh */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%; /* Hai cột, mỗi cột chiếm 40% */
+  justify-content: space-around;  /* Canh giữa */
+  align-items: center;            /* Canh giữa dọc */
+  row-gap: 20px;                  /* Khoảng cách giữa các hàng */
+}
+
+/* Chỉ ảnh bên trong .grid */
+.grid img {
+  width: 100%;   /* Ảnh chiếm hết chiều rộng cột */
+  border-radius: 8px; /* Bo góc nhẹ (tùy chọn) */
+}
